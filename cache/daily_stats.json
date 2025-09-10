@@ -1,0 +1,26 @@
+{
+  "2025-09-08": {
+    "date": "2025-09-08",
+    "total_images_sent": 0,
+    "scheduled_images_sent": 0,
+    "additional_images_sent": 0,
+    "another_one_requests": 2,
+    "last_request_time": "2025-09-08T22:01:58.562629",
+    "requests": [
+      {
+        "timestamp": "2025-09-08T21:56:58.040004",
+        "message_text": "another one",
+        "phone_number": "919886636043",
+        "request_type": "another_one",
+        "processed": false
+      },
+      {
+        "timestamp": "2025-09-08T22:01:58.562629",
+        "message_text": "Another one",
+        "phone_number": "919886636043",
+        "request_type": "another_one",
+        "processed": false
+      }
+    ]
+  }
+}

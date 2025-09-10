@@ -1,0 +1,11 @@
+fastapi
+uvicorn
+selenium
+webdriver-manager
+apscheduler
+pillow
+requests
+python-dotenv
+aiofiles
+pydantic-settings
+pytz
